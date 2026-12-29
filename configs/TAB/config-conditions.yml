@@ -1,0 +1,20 @@
+# CRY SMP — вставь блок conditions в основной config.yml TAB.
+# Требуется PlaceholderAPI и Simple Voice Chat.
+conditions:
+  voice_disabled:
+    conditions:
+      - "%voicechat_disabled%=disabled"
+    yes: "&e●"
+    no: "%condition:voice_installed%"
+  voice_installed:
+    conditions:
+      - "%voicechat_installed%=true"
+    yes: "&a●"
+    no: "%condition:voice_missing%"
+  voice_missing:
+    conditions:
+      - "%voicechat_not_installed%=false"
+    yes: "&c●"
+    no: "&c●"
+
+# Используй %condition:voice_disabled% в tabprefix/tagprefix групп TAB.
