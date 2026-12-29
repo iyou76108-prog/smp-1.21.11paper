@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "food",
+  "pattern": [
+    "GGG",
+    "GAG",
+    "GGG"
+  ],
+  "key": {
+    "G": "minecraft:gold_nugget",
+    "A": "minecraft:apple"
+  },
+  "result": {
+    "id": "minecraft:golden_apple",
+    "count": 1
+  }
+}
