@@ -1,0 +1,8 @@
+HOPLITE WEAPONS — установка
+1. Открой https://modrinth.com/datapack/vreds-hoplite-weapons
+2. Скачай версию 0.1.4 для Minecraft 1.21.11 и обязательный resource pack.
+3. Datapack ZIP положи в /world/datapacks/ (или datapacks папку активного мира).
+4. Resource pack — отдельный ZIP для игроков/серверного resource-pack prompt, не клади его в datapacks.
+5. Перезапусти сервер или выполни /reload; проверь /datapack list.
+6. Команда автора для выдачи оружия: /function vred_hoplite:get_all_weapons
+Лицензия ARR: используй оригинальные файлы со страницы автора. Автор предупреждает о возможных конфликтах с другими RP.
