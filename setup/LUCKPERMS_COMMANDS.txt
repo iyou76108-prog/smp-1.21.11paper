@@ -1,0 +1,20 @@
+Выполняй в консоли сервера (без начального /).
+lp creategroup owner
+lp creategroup admin
+lp creategroup moderator
+lp creategroup helper
+lp creategroup media
+lp group admin parent add default
+lp group moderator parent add default
+lp group helper parent add default
+lp group media parent add default
+lp group default permission set essentials.spawn true
+lp group default permission set essentials.home true
+lp group default permission set essentials.sethome true
+lp group default permission set essentials.delhome true
+lp group default permission set essentials.tpa true
+lp group default permission set essentials.tpaccept true
+lp group default permission set essentials.tpdeny true
+# Замени NICK на свой ник:
+lp user NICK parent set owner
+# Не выдавай персоналу wildcard (*) права; назначай их точечно.
