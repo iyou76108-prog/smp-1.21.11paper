@@ -1,0 +1,19 @@
+# Фрагмент groups.yml для TAB. Сверь имена групп с LuckPerms.
+_DEFAULT_:
+  tabprefix: "%condition:voice_disabled% &7[Игрок] &f"
+  tagprefix: "%condition:voice_disabled% &7[Игрок] &f"
+owner:
+  tabprefix: "%condition:voice_disabled% &d[Владелец] &f"
+  tagprefix: "%condition:voice_disabled% &d[Владелец] &f"
+admin:
+  tabprefix: "%condition:voice_disabled% &c[Админ] &f"
+  tagprefix: "%condition:voice_disabled% &c[Админ] &f"
+moderator:
+  tabprefix: "%condition:voice_disabled% &9[Модер] &f"
+  tagprefix: "%condition:voice_disabled% &9[Модер] &f"
+helper:
+  tabprefix: "%condition:voice_disabled% &a[Хелпер] &f"
+  tagprefix: "%condition:voice_disabled% &a[Хелпер] &f"
+media:
+  tabprefix: "%condition:voice_disabled% &b[Медиа] &f"
+  tagprefix: "%condition:voice_disabled% &b[Медиа] &f"
